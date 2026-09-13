@@ -1,4 +1,2 @@
-> 
-***
-_home_
-_General_
+^ HOME
+^ GENERAL
